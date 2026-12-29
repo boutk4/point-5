@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#11100e">
+<title>POINT 5 | Hotel & Hospitality</title>
+<style>
+:root{--gold:#d5ad62;--dark:#11100e;--cream:#f7f2e9}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:Arial,sans-serif;background:var(--cream);color:var(--dark);line-height:1.6}
+a{text-decoration:none;color:inherit}
+header{position:sticky;top:0;z-index:5;background:#11100ef5;color:white;padding:16px 7%;display:flex;justify-content:space-between;align-items:center}
+.logo{font: bold 29px Georgia,serif;letter-spacing:4px;color:var(--gold)}
+nav{display:flex;gap:23px;align-items:center}
+nav a{font-size:13px}nav a:hover{color:var(--gold)}
+.btn{display:inline-block;background:var(--gold);color:#17130c;padding:12px 22px;border:0;border-radius:3px;font-weight:bold;cursor:pointer}
+.menu{display:none;background:none;border:0;color:white;font-size:27px}
+.hero{min-height:620px;padding:85px 9%;display:flex;align-items:center;color:white;background:linear-gradient(90deg,#000c,#0002),url('https://images.unsplash.com/photo-1566073771259-6a8506099945?w=1800') center/cover}
+.hero div{max-width:650px}.eyebrow{color:var(--gold);letter-spacing:4px;text-transform:uppercase;font-size:12px;margin-bottom:16px}
+h1{font:clamp(48px,7vw,82px)/1.08 Georgia,serif;margin-bottom:20px}h1 span{color:var(--gold)}
+.hero p{max-width:530px;margin-bottom:28px;color:#eee}
+section{padding:78px 8%}.heading{text-align:center;margin:0 auto 38px}.heading small{color:#9b7433;letter-spacing:3px;text-transform:uppercase}.heading h2{font:clamp(32px,5vw,46px) Georgia,serif;margin:8px 0}.heading p{color:#777}
+.about{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:center}
+.about img{width:100%;height:410px;object-fit:cover}.about h2{font:43px/1.2 Georgia,serif;margin:10px 0 18px}.about p{color:#666;margin-bottom:16px}
+.dark{background:var(--dark);color:white}.features,.rooms,.gallery-grid,.contact-grid{display:grid;gap:18px}
+.features{grid-template-columns:repeat(4,1fr)}.feature{border:1px solid #514632;text-align:center;padding:27px 16px}.feature b{display:block;color:var(--gold);margin:8px}
+.rooms{grid-template-columns:repeat(3,1fr)}.room{background:white;box-shadow:0 5px 25px #0000000c}.room img{width:100%;height:220px;object-fit:cover}.room div{padding:20px}.room h3{font:24px Georgia,serif}.room p{color:#777;margin:10px 0 18px}
+.gallery-grid{grid-template-columns:repeat(3,1fr)}.gallery-card{background:#24211c;overflow:hidden}.gallery-card img,.gallery-card video{display:block;width:100%;height:340px;object-fit:cover}.gallery-card p{padding:12px 14px;color:#eee;font-size:13px}
+.booking{background:linear-gradient(#000c,#000c),url('https://images.unsplash.com/photo-1571896349842-33c89424de2d?w=1600') center/cover;color:white}
+.booking-inner{max-width:760px;margin:auto;text-align:center}.booking-inner h2{font:44px Georgia,serif;margin-bottom:12px}.booking-inner>p{color:#ddd;margin-bottom:25px}
+form{display:grid;grid-template-columns:1fr 1fr;gap:13px;text-align:left}input,select,textarea{width:100%;padding:14px;border:1px solid #c7a76d;border-radius:3px;font:15px Arial}textarea,form button{grid-column:1/-1}
+.contact-grid{grid-template-columns:repeat(3,1fr)}.contact-card{background:white;text-align:center;padding:27px 15px}.contact-card h3{margin:8px}.contact-card p{color:#777;font-size:14px}
+footer{background:var(--dark);color:white;padding:45px 8% 20px}.footgrid{display:grid;grid-template-columns:2fr 1fr 1fr;gap:30px;margin-bottom:28px}footer h3{color:var(--gold);margin-bottom:10px}footer p,footer a{display:block;color:#bbb;font-size:14px;margin:6px 0}.copy{text-align:center;border-top:1px solid #38342e;padding-top:18px;color:#888;font-size:12px}
+.whatsapp{position:fixed;right:18px;bottom:20px;z-index:8;background:#20c76a;color:white;border-radius:30px;padding:13px 18px;font-weight:bold;box-shadow:0 5px 20px #0004}
+@media(max-width:800px){nav{display:none;position:absolute;top:65px;left:0;width:100%;background:#111;padding:20px;flex-direction:column}nav.open{display:flex}.menu{display:block}.about{grid-template-columns:1fr}.features{grid-template-columns:repeat(2,1fr)}.rooms{grid-template-columns:1fr 1fr}.gallery-grid{grid-template-columns:repeat(2,1fr)}.contact-grid{grid-template-columns:1fr}.footgrid{grid-template-columns:1fr}}
+@media(max-width:520px){section{padding:58px 6%}.hero{min-height:540px;padding:60px 7%}.rooms{grid-template-columns:1fr}.gallery-grid{grid-template-columns:1fr 1fr}.gallery-card img,.gallery-card video{height:240px}.about h2{font-size:35px}form{grid-template-columns:1fr}textarea,form button{grid-column:auto}}
+</style>
+</head>
+<body>
+<header>
+  <a class="logo" href="#home">POINT 5</a>
+  <button class="menu" onclick="document.querySelector('nav').classList.toggle('open')" aria-label="Toggle menu">☰</button>
+  <nav>
+    <a href="#home">Home</a><a href="#about">About</a><a href="#rooms">Rooms</a>
+    <a href="#facilities">Facilities</a><a href="#gallery">Gallery</a><a href="#contact">Contact</a>
+    <a class="btn" href="#booking">Book Now</a>
+  </nav>
+</header>
+
+<main>
+<section class="hero" id="home">
+  <div><div class="eyebrow">Welcome to POINT 5</div>
+  <h1>Experience <span>Luxury.</span><br>Enjoy Life.</h1>
+  <p>Discover comfort, elegance and warm hospitality at POINT 5, Ogbogu Town, Ogba, Rivers State, Nigeria.</p>
+  <a class="btn" href="#booking">RESERVE YOUR STAY →</a></div>
+</section>
+
+<section id="about">
+  <div class="about">
+    <img src="assets/point5-gallery-photo.webp" alt="Guest photo supplied for the POINT 5 gallery">
+    <div><div class="eyebrow">Our Hotel</div><h2>Where Comfort Meets Elegance</h2>
+    <p>Welcome to POINT 5, a destination designed for relaxation, comfort and memorable experiences.</p>
+    <p>Whether you are visiting for business, leisure or a special occasion, we want every moment of your stay to feel special.</p>
+    <a class="btn" href="#contact">CONTACT US</a></div>
+  </div>
+</section>
+
+<section class="dark" id="facilities">
+  <div class="heading"><small>Our Services</small><h2>Hotel Facilities</h2><p>Enjoy comfort and convenience during your stay.</p></div>
+  <div class="features">
+    <div class="feature"><div style="font-size:32px">🛏️</div><b>Comfortable Rooms</b><p>Relaxing accommodation.</p></div>
+    <div class="feature"><div style="font-size:32px">🍽️</div><b>Dining</b><p>Enjoy delicious meals.</p></div>
+    <div class="feature"><div style="font-size:32px">🥂</div><b>Relaxation</b><p>A welcoming atmosphere.</p></div>
+    <div class="feature"><div style="font-size:32px">🛎️</div><b>Guest Service</b><p>Friendly assistance.</p></div>
+  </div>
+</section>
+
+<section id="rooms">
+  <div class="heading"><small>Accommodation</small><h2>Rooms & Suites</h2><p>Enquire about the room that suits your stay.</p></div>
+  <div class="rooms">
+    <article class="room"><img src="https://images.unsplash.com/photo-1611892440504-42a792e24d32?w=900" alt="Hotel bedroom"><div><h3>Standard Room</h3><p>A comfortable space for a relaxing stay.</p><a class="btn" href="#booking">Enquire Now</a></div></article>
+    <article class="room"><img src="https://images.unsplash.com/photo-1616486338812-3dadae4b4ace?w=900" alt="Elegant hotel interior"><div><h3>Deluxe Room</h3><p>Extra comfort with an elegant atmosphere.</p><a class="btn" href="#booking">Enquire Now</a></div></article>
+    <article class="room"><img src="https://images.unsplash.com/photo-1582719478250-c89cae4dc85b?w=900" alt="Luxury hotel suite"><div><h3>Executive Suite</h3><p>A spacious accommodation experience.</p><a class="btn" href="#booking">Enquire Now</a></div></article>
+  </div>
+</section>
+
+<section class="dark" id="gallery">
+  <div class="heading"><small>POINT 5 Lifestyle</small><h2>Photo & Video Gallery</h2><p>Glamour, guest moments and POINT 5 memories.</p></div>
+  <div class="gallery-grid">
+    <div class="gallery-card"><img src="https://preema-aura.com/cdn/shop/files/Mystique_Horizons.jpg?v=1754668040&width=1920" alt="Adult Black woman in glamorous resort fashion" loading="lazy"><p>Poolside Elegance</p></div>
+    <div class="gallery-card"><img src="https://imgix.bustle.com/uploads/image/2020/8/20/aac2442f-ade7-4bdc-92be-a7fb5148548e-i-7qgjpbk-x3.jpg?crop=faces&fit=crop&fm=jpg&h=1200&w=1200" alt="Adult Black women in fashionable swimwear" loading="lazy"><p>African Resort Fashion</p></div>
+    <div class="gallery-card"><img src="https://ivyekongfashion.com/cdn/shop/files/sharon-brown-sequin-dress-3678526_1080x.png?v=1764892091" alt="Adult Black woman in an evening dress" loading="lazy"><p>Evening Glamour</p></div>
+    <div class="gallery-card"><img src="https://m.ahstatic.com/is/image/accorhotels/aja_p_6047-92%3A8by10?dpr=on%2C1.5&fmt=jpg&hei=418&icc=sRGB&iccEmbed=true&op_usm=1.75%2C0.3%2C2%2C0&qlt=80&resMode=sharp2&wid=335" alt="Adult Black woman in poolside swimwear" loading="lazy"><p>Resort Chic</p></div>
+    <div class="gallery-card"><img src="https://kevabykevaj.com/cdn/shop/files/zahara_front.png?v=1781844129" alt="Adult Black fashion model in stylish swimwear" loading="lazy"><p>Swimwear Style</p></div>
+    <div class="gallery-card"><img src="https://cdn.shopify.com/s/files/1/0682/7678/1320/files/1222F67A-E157-47E1-8A76-63B38DDAB61C.jpg?v=1678278713&width=1500" alt="Adult Black woman in a luxury resort outfit" loading="lazy"><p>Golden Luxury</p></div>
+    <div class="gallery-card"><img src="https://images.squarespace-cdn.com/content/v1/52440ddbe4b03b33d728e5ea/1462802414963-WZ9MC354KXMKRQJC6J47/Screenshot%2B2016-05-09%2B15.58.35.jpg" alt="Adult Black woman in African resort fashion" loading="lazy"><p>African Beauty</p></div>
+    <div class="gallery-card"><img src="https://houseofnala.com/cdn/shop/files/NALA_Prive_Lace_Evening_Gown.jpg?v=1785415327&width=660" alt="Adult Black woman in a sophisticated evening gown" loading="lazy"><p>Sophisticated Style</p></div>
+    <div class="gallery-card"><img src="https://imgix.bustle.com/uploads/image/2020/8/20/aac2442f-ade7-4bdc-92be-a7fb5148548e-i-7qgjpbk-x3.jpg?crop=faces&fit=crop&fm=jpg&h=1200&w=1200" alt="Adult Black women in resort swimwear" loading="lazy"><p>Summer Confidence</p></div>
+    <div class="gallery-card"><img src="https://preema-aura.com/cdn/shop/files/Mystique_Horizons.jpg?v=1754668040&width=1920" alt="Adult Black woman in a vibrant resort dress" loading="lazy"><p>POINT 5 Glamour</p></div>
+    <div class="gallery-card"><img src="assets/point5-gallery-photo.webp" alt="Photo supplied by POINT 5 owner" loading="lazy"><p>Your Uploaded Photo</p></div>
+    <div class="gallery-card"><video controls preload="metadata" playsinline><source src="assets/point5-video-1.mp4" type="video/mp4">Your browser does not support video.</video><p>Your Uploaded Video 1</p></div>
+    <div class="gallery-card"><video controls preload="metadata" playsinline><source src="assets/point5-video-2.mp4" type="video/mp4">Your browser does not support video.</video><p>Your Uploaded Video 2</p></div>
+  </div>
+</section>
+
+<section class="booking" id="booking">
+  <div class="booking-inner"><div class="eyebrow">Reservations</div><h2>Book Your Stay</h2>
+  <p>Send your booking enquiry directly to POINT 5 customer service on WhatsApp.</p>
+  <form id="bookingForm">
+    <input id="guestName" placeholder="Your full name" required>
+    <input id="guestPhone" type="tel" placeholder="Your phone number" required>
+    <input id="checkIn" type="date" aria-label="Check-in date" required>
+    <input id="checkOut" type="date" aria-label="Check-out date" required>
+    <select id="roomType" required><option value="">Select room type</option><option>Standard Room</option><option>Deluxe Room</option><option>Executive Suite</option></select>
+    <select id="guests"><option>1 Guest</option><option>2 Guests</option><option>3 Guests</option><option>4 Guests</option><option>5+ Guests</option></select>
+    <textarea id="message" rows="3" placeholder="Additional requests (optional)"></textarea>
+    <button class="btn" type="submit">SEND BOOKING REQUEST ON WHATSAPP →</button>
+  </form></div>
+</section>
+
+<section id="contact">
+  <div class="heading"><small>Get In Touch</small><h2>Contact POINT 5</h2><p>We are ready to assist you.</p></div>
+  <div class="contact-grid">
+    <div class="contact-card"><div style="font-size:30px">📍</div><h3>Our Location</h3><p>Ogbogu Town, Ogba, Rivers State, Nigeria</p></div>
+    <div class="contact-card"><div style="font-size:30px">📞</div><h3>Customer Service</h3><p><a href="tel:+2347037945462">07037945462</a></p></div>
+    <div class="contact-card"><div style="font-size:30px">💬</div><h3>WhatsApp</h3><p>Chat with us for enquiries and reservations.</p><a class="btn" href="https://wa.me/2347037945462" target="_blank" rel="noopener">CHAT WITH US</a></div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="footgrid">
+    <div><div class="logo">POINT 5</div><p style="margin-top:14px">Comfort, elegance and warm hospitality in Rivers State.</p></div>
+    <div><h3>Quick Links</h3><a href="#about">About</a><a href="#rooms">Rooms</a><a href="#gallery">Gallery</a><a href="#booking">Reservations</a></div>
+    <div><h3>Contact</h3><p>Ogbogu Town, Ogba, Rivers State, Nigeria</p><a href="tel:+2347037945462">07037945462</a><a href="https://wa.me/2347037945462">WhatsApp Us</a></div>
+  </div>
+  <div class="copy">© <span id="year"></span> POINT 5 Hotel. All Rights Reserved.</div>
+</footer>
+
+<a class="whatsapp" href="https://wa.me/2347037945462?text=Hello%20POINT%205%2C%20I%20would%20like%20to%20make%20an%20enquiry." target="_blank" rel="noopener">WhatsApp Us</a>
+
+<script>
+document.getElementById('year').textContent = new Date().getFullYear();
+const today = new Date().toISOString().slice(0,10);
+const checkIn = document.getElementById('checkIn');
+const checkOut = document.getElementById('checkOut');
+checkIn.min = today;
+checkOut.min = today;
+checkIn.addEventListener('change', () => {
+  checkOut.min = checkIn.value;
+  if (checkOut.value && checkOut.value <= checkIn.value) checkOut.value = '';
+});
+document.getElementById('bookingForm').addEventListener('submit', event => {
+  event.preventDefault();
+  const arrival = checkIn.value, departure = checkOut.value;
+  if (departure <= arrival) { alert('Check-out must be after check-in.'); return; }
+  const details = [
+    'Hello POINT 5 Hotel! I would like to make a reservation.',
+    'Name: ' + document.getElementById('guestName').value,
+    'Phone: ' + document.getElementById('guestPhone').value,
+    'Check-in: ' + arrival,
+    'Check-out: ' + departure,
+    'Room: ' + document.getElementById('roomType').value,
+    'Guests: ' + document.getElementById('guests').value,
+    'Additional requests: ' + (document.getElementById('message').value || 'None')
+  ].join('\\n');
+  window.open('https://wa.me/2347037945462?text=' + encodeURIComponent(details), '_blank', 'noopener');
+});
+</script>
+</body>
+</html>
